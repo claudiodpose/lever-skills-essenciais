@@ -11,6 +11,7 @@ Mantido pela Lever Boards. Licença MIT (uso livre, inclusive comercial, mantend
 | [brand-md-builder](skills/brand-md-builder/SKILL.md) | Entrevista em 5 passos (cerca de 15 minutos) e entrega o `brand.md`, o arquivo que faz a IA seguir a sua marca | Estagiário | 1.2.0 | Não testada de ponta a ponta nas 3 IAs |
 | [cerebro-do-agente](skills/cerebro-do-agente/SKILL.md) | Entrevista e entrega a Ficha do Agente: perfil, habilidades, processo, acesso, guardrails e ROI estimado | Estagiário | 0.1.0 | Rascunho, não testada |
 | [extrator-de-sop](skills/extrator-de-sop/SKILL.md) | Converte relato informal, transcrição ou passo a passo gravado em SOP com gatilhos, responsabilidades, critérios de aceite e pontos de falha | Estagiário | — | Testada só com exemplo interno |
+| [dre-montar-e-revisar](skills/dre-montar-e-revisar/SKILL.md) | Monta ou revisa a DRE no padrão brasileiro (Lei 6.404, CPC) a partir de balancete, extratos ou planilhas, sem inventar números e perguntando quando faltar dado | Estagiário | — | Testada só com exemplo fictício |
 
 ## Como usar
 
@@ -46,5 +47,7 @@ skills/
   cerebro-do-agente/
     SKILL.md
   extrator-de-sop/
+    SKILL.md
+  dre-montar-e-revisar/
     SKILL.md
 ```
