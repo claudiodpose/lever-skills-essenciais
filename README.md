@@ -13,6 +13,7 @@ Mantido pela Lever Boards. Licença MIT (uso livre, inclusive comercial, mantend
 | [extrator-de-sop](skills/extrator-de-sop/SKILL.md) | Converte relato informal, transcrição ou passo a passo gravado em SOP com gatilhos, responsabilidades, critérios de aceite e pontos de falha | Estagiário | — | Testada só com exemplo interno |
 | [analise-de-concorrentes](skills/analise-de-concorrentes/SKILL.md) | Identifica os principais concorrentes e lê o mercado de uma empresa de qualquer setor a partir do nome, site ou descrição, com fontes públicas citadas, sem inventar dados e terminando em ações priorizadas | Estagiário | — | Não testada |
 | [dre-montar-e-revisar](skills/dre-montar-e-revisar/SKILL.md) | Monta ou revisa a DRE no padrão brasileiro (Lei 6.404, CPC) a partir de balancete, extratos ou planilhas, sem inventar números e perguntando quando faltar dado | Estagiário | — | Testada só com exemplo fictício |
+| [revisor-tributario-societario](skills/revisor-tributario-societario/SKILL.md) | Revisa o enquadramento tributário e societário com foco na reforma (CBS, IBS, Imposto Seletivo): organiza premissas, aponta riscos e monta uma proposta inicial para validar com o contador. Acelera, não decide | Estagiário | — | Não testada |
 
 ## Como usar
 
@@ -52,5 +53,7 @@ skills/
   analise-de-concorrentes/
     SKILL.md
   dre-montar-e-revisar/
+    SKILL.md
+  revisor-tributario-societario/
     SKILL.md
 ```
